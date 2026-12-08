@@ -1,8 +1,5 @@
-
 public class SachThamKhao extends Sach {
-
-    @Override
-    public double tinhThanhTien() {
-        return 0.0;
+    public SachThamKhao(String tenSach, int soLuong, double donGia) {
+        super(tenSach, soLuong, donGia);
     }
 }
